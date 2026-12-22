@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A forbidden digit block has zero expected count and creates no imposed limit. An empty block, if admitted, has occurrence count and expectation both n, so excluding it leaves normality unchanged. The uniformly distributed condition uses the half-open interval within zero and one, including intervals touching either endpoint. The first few terms of a sequence and the one-start shift in equation 5 do not affect a divergent normalized limit.",
+      "clause": "source-claim",
+      "conclusion": "The exact Lean target is MeasurableSet for the explicitly supplied Borel sigma algebra on the product space of sequences of natural numbers. That is the Borel-subset question of the fixed edition. It neither assumes the desired conclusion nor replaces it with co-analyticity or a weaker fixed-base statement.",
+      "definitions": "Page 3 equation 3 gives the digit expansion and infinitely many nonmaximal digits. The Lean definitions use the first n terms as prefix products and zero-based indexing. Equations 4 and 6 become the admissible-digit indicator, expected count, and limit of count divided by expectation. Equation 5 shifts the permitted starting positions by one relative to the proposal. The counts differ by at most one, so their normalized limits agree whenever the expected count tends to infinity. Distribution normality uses precisely the fractional parts of the prefix products times the expansion value and the interval frequencies.",
+      "dependencies": "Mathlib supplies the topology, Borel sigma algebra, finite-index counting and limits, but the exact coincidence-set Borel question is absent from the inspected results. Reference 3 proves fixed-base Borel complexity only, and the original edition itself leaves Question 1.4 open. The co-analytic premise is an adjacent separately transcribed claim, not a hidden assumption. The exact assigned Lean file elaborated in Lean 4.35.0.",
+      "hypotheses": "The condition that every radix is at least two ensures all prefix products are positive. For an admissible digit sequence the contribution at index n is bounded by the difference of reciprocal consecutive products. The sum converges and the infinitely many nonmaximal digits exclude the ambiguous upper representation. The divergence implication is local to each individual nonempty block as in the source.",
+      "nonvacuity": "The constant base two belongs to the intended set by Wall equivalence stated on page 2. As a contrasting explicit base, q at zero-based index n equal to 2 to the power n plus one makes the sum of reciprocal radices finite, so every block expectation is bounded. The all-zero digit sequence is then normal vacuously, but its fractional parts are all zero and the observed frequency of the interval from zero to one half is one. Thus this base does not belong to the set. The formal domain admits both tests.",
+      "quantifiers": "The set is defined on all functions from the natural numbers to natural numbers with every term at least two. The universal digit-sequence quantifier considers every canonical Q expansion and imposes the equivalence in both directions. There is no boundedness, ergodicity, periodicity or divergent-base premise.",
+      "scope_and_credit": "The original PDF names Sohail Farhangi and Bill Mance and its arXiv identifier and version match the cited 2025 edition. The closing passage of section 1.1 contains the set definition, the stated co-analyticity and the Borel question. The author attribution and English and Chinese source fields agree with that passage. The earlier fixed-base complexity result of Airey, Jackson and Mance is independently credited and does not decide the varying-base question.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "fdbd442e0385ae4b1ef23465a4bed31e5c58cb5f9c293404c616c678c56170b7",
+  "repository": "lean4human/L4H-20261222-094823-9E4C-CantorSeriesNormalityCoincidenceSetIsBorel",
+  "reviewer_operation": "site-review-mzHN_wQXT6f3PrTNAiQ-shS85d73FfcRITP6S2kFE3s",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The independently checked target starts with all basic sequences and implements both definitions from equation 3 through equation 6 of the fixed edition. The universal equivalence forms exactly the set named in Question 1.4. The final Lean proposition states the corresponding analytic-complement or Borel assertion in the entire Baire space. The checks below cover all domains, hypotheses, both directions of the coincidence relation, boundary behavior, the original attribution and the final assertion.",
+  "source_digest": "f44411297710868e011508cc545a3e3e42c2a7bb0b46a0c48b646bd809c21a47",
+  "target_id": "proposition"
+}
